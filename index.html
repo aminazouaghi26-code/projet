@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio d'Amina Zouaghi, étudiante en 1ère année cycle ingénieur Génie Informatique à l'IIT">
+    <title>Accueil | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html" class="actif">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Présentation ===== -->
+    <section class="hero">
+        <div class="hero-texte">
+            <p class="hello">Bonjour, je suis</p>
+            <h1>Amina <strong>Zouaghi</strong></h1>
+            <p class="titre-metier"><b>Étudiante en 1ère année cycle ingénieur - Génie Informatique</b></p>
+            <p class="bio">
+                Titulaire d'une licence en Informatique de Gestion, je poursuis
+                aujourd'hui mon cycle ingénieur à l'<em>IIT</em>. Passionnée par le développement
+                d'applications, les <strong>réseaux</strong> et la <strong>sécurité informatique</strong>,
+                je vous invite à découvrir mon parcours, mes projets et mes compétences.
+            </p>
+
+            <div class="boutons">
+                <a href="parcours.html" class="btn btn-plein">Voir mon parcours</a>
+                <a href="contact.html" class="btn btn-contour">Me contacter</a>
+            </div>
+
+            <div class="reseaux">
+                <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/" title="LinkedIn">in</a>
+                <a href="https://github.com/" title="GitHub">Gh</a>
+                <a href="mailto:aminazouaghi26@gmail.com" title="Email">@</a>
+            </div>
+        </div>
+
+        <div class="hero-photo">
+            <img src="images/profil/photo.jpg" alt="Photo d'Amina Zouaghi">
+            <div class="badge">Élève ingénieure à l'IIT</div>
+            <div class="deco deco-etoile">✦</div>
+            <div class="deco deco-cercle"></div>
+            <div class="deco deco-contour"></div>
+        </div>
+    </section>
+
+    <!-- ===== Accès rapide ===== -->
+    <section class="section">
+        <h2>Découvrir mon site</h2>
+        <div class="cartes">
+            <article class="carte">
+                <div class="icone">🎓</div>
+                <h3>Parcours</h3>
+                <p>Mes diplômes et ma formation académique.</p>
+                <a href="parcours.html">Voir le parcours</a>
+            </article>
+            <article class="carte">
+                <div class="icone">💻</div>
+                <h3>Compétences</h3>
+                <p>Langages, outils et méthodes que je maîtrise.</p>
+                <a href="competences.html">Voir les compétences</a>
+            </article>
+            <article class="carte">
+                <div class="icone">📅</div>
+                <h3>Événements</h3>
+                <p>Les manifestations et formations auxquelles j'ai participé.</p>
+                <a href="evenements.html">Voir les événements</a>
+            </article>
+            <article class="carte">
+                <div class="icone">❓</div>
+                <h3>Quiz IT</h3>
+                <p>Testez vos connaissances en informatique.</p>
+                <a href="quiz.html">Lancer le quiz</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== Citation + chiffres ===== -->
+    <section class="section">
+        <div class="bandeau">
+            <p class="citation">
+                « Le code est comme l'humour : quand on doit l'expliquer, il est mauvais. »
+            </p>
+            <div class="chiffres">
+                <div class="chiffre">
+                    <strong>4</strong>
+                    <p>Projets réalisés</p>
+                </div>
+                <div class="chiffre">
+                    <strong>2</strong>
+                    <p>Événements</p>
+                </div>
+                <div class="chiffre">
+                    <strong>9</strong>
+                    <p>Langages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matières étudiées par Amina Zouaghi">
+    <title>Matières | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html" class="actif">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Bandeau d'ouverture ===== -->
+    <section class="passions-hero">
+        <div class="cercle cercle1"></div>
+        <div class="cercle cercle2"></div>
+        <div class="cercle cercle3"></div>
+        <h1>Ce que j'ai appris</h1>
+        <p>Quatre années de formation en informatique, des bases du web jusqu'au génie logiciel.</p>
+    </section>
+
+    <!-- ===== Liens vers les parties de la page ===== -->
+    <section class="section">
+        <div class="ancres">
+            <a href="#iit" class="btn btn-plein">Cycle ingénieur</a>
+            <a href="#l3" class="btn btn-contour">Licence 3</a>
+            <a href="#l2" class="btn btn-contour">Licence 2</a>
+            <a href="#l1" class="btn btn-contour">Licence 1</a>
+        </div>
+    </section>
+
+    <!-- ===== Cycle ingénieur ===== -->
+    <section class="section pile" id="iit">
+        <h2>Cycle ingénieur - IIT</h2>
+        <div class="cartes">
+            <article class="carte c-indigo">
+                <div class="icone">🎓</div>
+                <h3>1ère année Génie Informatique</h3>
+                <p class="etablissement">Semestre 1 - 2026/2027</p>
+                <h4>Programmation</h4>
+                <ul class="badges">
+                    <li>Algorithmique et programmation procédurale en langage C</li>
+                    <li>Programmation Python</li>
+                    <li>Programmation Web</li>
+                </ul>
+                <h4>Systèmes et réseaux</h4>
+                <ul class="badges">
+                    <li>Systèmes d'exploitation</li>
+                    <li>Systèmes logiques</li>
+                    <li>Architecture des ordinateurs</li>
+                    <li>Transmission de données</li>
+                </ul>
+                <h4>Bases de données</h4>
+                <ul class="badges">
+                    <li>Bases de données : préparation à la certification Oracle 1</li>
+                </ul>
+                <h4>Mathématiques</h4>
+                <ul class="badges">
+                    <li>Math pour ingénieur I</li>
+                    <li>Probabilité et statistique</li>
+                </ul>
+                <h4>Gestion et entreprise</h4>
+                <ul class="badges">
+                    <li>Comptabilité pour l'ingénieur</li>
+                    <li>Culture entrepreneuriale</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== Licence ===== -->
+    <section class="section pile">
+        <h2>Licence en Informatique de Gestion - FSEGS</h2>
+        <article class="carte c-fuchsia" id="l3">
+            <div class="icone">3️⃣</div>
+            <h3>Licence 3</h3>
+            <p class="etablissement">Développement, génie logiciel et décisionnel</p>
+            <h4>Développement</h4>
+            <ul class="badges">
+                <li>JEE (Spring Boot)</li>
+                <li>Laravel</li>
+                <li>Développement mobile avec Flutter</li>
+            </ul>
+            <h4>Génie logiciel</h4>
+            <ul class="badges">
+                <li>Génie logiciel (conception et développement complets d'une application React et Spring Boot)</li>
+                <li>Conception orientée objet</li>
+            </ul>
+            <h4>Données et systèmes d'information</h4>
+            <ul class="badges">
+                <li>Bases de données Oracle</li>
+                <li>Business Intelligence</li>
+                <li>ERP Odoo</li>
+            </ul>
+            <h4>Management</h4>
+            <ul class="badges">
+                <li>Gestion de carrière</li>
+                <li>Gestion de projet SI</li>
+                <li>Stratégie des affaires</li>
+            </ul>
+        </article>
+        <article class="carte c-bleu" id="l2">
+            <div class="icone">2️⃣</div>
+            <h3>Licence 2</h3>
+            <p class="etablissement">Programmation objet, bases de données et frameworks</p>
+            <h4>Programmation</h4>
+            <ul class="badges">
+                <li>C#</li>
+                <li>JavaScript</li>
+                <li>Programmation orientée objet Java</li>
+                <li>POO avancée Java</li>
+                <li>PHP</li>
+                <li>React</li>
+                <li>.NET</li>
+            </ul>
+            <h4>Bases de données</h4>
+            <ul class="badges">
+                <li>PL/SQL</li>
+                <li>SGBD</li>
+                <li>Bases de données Oracle</li>
+                <li>Big Data et Cloud</li>
+            </ul>
+            <h4>Conception et algorithmique</h4>
+            <ul class="badges">
+                <li>Conception orientée objet</li>
+                <li>UML avancé</li>
+                <li>Problem solving et complexité des algorithmes</li>
+            </ul>
+            <h4>Systèmes d'information</h4>
+            <ul class="badges">
+                <li>Business Process Management (gestion des flux)</li>
+                <li>Sécurité des SI</li>
+            </ul>
+        </article>
+        <article class="carte c-violet" id="l1">
+            <div class="icone">1️⃣</div>
+            <h3>Licence 1</h3>
+            <p class="etablissement">Les fondations : web, algorithmique et systèmes</p>
+            <h4>Web</h4>
+            <ul class="badges">
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+            <h4>Algorithmique et programmation</h4>
+            <ul class="badges">
+                <li>Algorithmique et langage C</li>
+                <li>Théorie des langages et automates</li>
+            </ul>
+            <h4>Systèmes</h4>
+            <ul class="badges">
+                <li>Linux</li>
+                <li>Systèmes logiques</li>
+                <li>Architecture des ordinateurs</li>
+            </ul>
+            <h4>Mathématiques et conception</h4>
+            <ul class="badges">
+                <li>Mathématiques</li>
+                <li>Probabilités</li>
+                <li>UML</li>
+            </ul>
+            <h4>Gestion</h4>
+            <ul class="badges">
+                <li>Principes de gestion</li>
+                <li>Comptabilité</li>
+                <li>Système d'information comptable (requêtes SQL)</li>
+                <li>Bases de données Oracle</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>

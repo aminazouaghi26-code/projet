@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Événements et manifestations auxquels Amina Zouaghi a participé">
+    <title>Événements | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html" class="actif">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Titre de la page ===== -->
+    <section class="passions-hero">
+        <div class="cercle cercle1"></div>
+        <div class="cercle cercle2"></div>
+        <div class="cercle cercle3"></div>
+        <h1>Événements et manifestations</h1>
+        <p>Les journées, concours et salons auxquels j'ai participé ou que j'ai organisés</p>
+    </section>
+
+    <!-- ===== Liste des événements ===== -->
+    <section class="section">
+        <h2>Mes événements</h2>
+
+        <article class="evenement">
+            <div class="evenement-image">
+                <img src="images/evenements/jmi.jpg" alt="Photo de la Journée des métiers de l'informatique">
+            </div>
+            <div class="evenement-texte">
+                <span class="date-event">7 décembre 2024</span>
+                <h3>Journée des métiers de l'informatique (JMI) - 4e édition</h3>
+                <p><b>Lieu / organisation :</b> IIT, en collaboration avec la FSEGS et l'ISAAS</p>
+                <p>Cet événement, accueilli par l'IIT en collaboration avec la FSEGS et l'ISAAS, est une porte d'entrée
+                    pour les étudiants qui souhaitent découvrir les stages et les opportunités de carrière dans le monde
+                    de la technologie.</p>
+                <p>Les étudiants sont venus avec leur CV et ont rencontré les entreprises présentes. Un espace dédié
+                    leur permettait de découvrir de nombreuses offres de stage.</p>
+
+            </div>
+        </article>
+        <article class="evenement">
+            <div class="evenement-image">
+                <img src="images/evenements/magicacode.jpg" alt="Photo de l'ideathon Magicacode">
+            </div>
+            <div class="evenement-texte">
+                <span class="date-event">8 décembre 2024</span>
+                <h3>Magicacode - Ideathon</h3>
+                <p><b>Lieu / organisation :</b> FSEGS, Sfax</p>
+                <p>Le 8 décembre, nous avons organisé à la FSEGS Magicacode, un ideathon qui a offert aux participants
+                    une plateforme pour montrer leur créativité et leur capacité à résoudre des problèmes.</p>
+                <p>Axé sur l'innovation et la collaboration, l'événement a réuni des talents qui ont travaillé ensemble
+                    pour donner vie à leurs idées.</p>
+            </div>
+        </article>
+        <article class="evenement">
+            <div class="evenement-image">
+                <img src="images/evenements/career-fair.jpg" alt="Banderole du Career Fair du 26 février 2025">
+            </div>
+            <div class="evenement-texte">
+                <span class="date-event">26 février 2025</span>
+                <h3>Career Fair - « Pursue Your Future Career »</h3>
+                <p><b>Lieu / organisation :</b> FSEGS, Sfax - Microsoft Tech Club FSEGS, Département Sciences de
+                    Gestion, Université de Sfax</p>
+                <p>Le Career Fair est un salon de l'emploi organisé par le Microsoft Tech Club FSEGS. Son objectif est
+                    d'aider les étudiants à explorer les tendances du marché, à élargir leur réseau et à trouver
+                    l'emploi de leurs rêves, grâce à la présence de plusieurs entreprises partenaires.</p>
+            </div>
+        </article>
+        <article class="evenement">
+            <div class="evenement-image">
+                <img src="images/evenements/gameon.jpg" alt="Photo de l'idéathon GameOn">
+            </div>
+            <div class="evenement-texte">
+                <span class="date-event">9 avril 2025</span>
+                <h3>GameOn - Idéathon pour collégiens</h3>
+                <p><b>Lieu / organisation :</b> Microsoft Tech Club FSEGS, en collaboration avec le Collège Elite</p>
+                <p>GameOn est un idéathon destiné aux collégiens de 13 à 15 ans. À travers des quiz interactifs, des
+                    défis numériques et des jeux sur ordinateur, les participants ont développé leur créativité, leur
+                    logique et leur esprit d'équipe.</p>
+                <p>Cette édition a été marquée par une compétition dynamique, avec la victoire de l'équipe <b>Smart
+                        Coders Flash</b>.</p>
+            </div>
+        </article>
+    </section>
+
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>

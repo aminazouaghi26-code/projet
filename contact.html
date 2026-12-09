@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacter Amina Zouaghi">
+    <title>Contact | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html" class="actif">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Bandeau d'ouverture ===== -->
+    <section class="passions-hero">
+        <div class="cercle cercle1"></div>
+        <div class="cercle cercle2"></div>
+        <div class="cercle cercle3"></div>
+        <h1>Parlons-en</h1>
+        <p>Une question, une opportunité de stage ou de collaboration ? Écris-moi, je te répondrai avec plaisir.</p>
+    </section>
+
+    <!-- ===== Coordonnées + formulaire ===== -->
+    <section class="section">
+        <div class="contact-layout">
+
+            <article class="contact-infos">
+                <h2>Mes coordonnées</h2>
+                <p>Tu peux utiliser le formulaire ou me contacter directement.</p>
+                <ul>
+                    <li><b>Email</b><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></li>
+                    <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">Amina Zouaghi</a>
+                    </li>
+                    <li><b>Localisation</b>Sfax, Tunisie</li>
+                    <li><b>Formation</b>Cycle ingénieur en Génie Informatique, IIT</li>
+                </ul>
+            </article>
+
+            <form class="formulaire" onsubmit="return validerFormulaire()" novalidate>
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom et prénom">
+                    <p class="erreur" id="erreur-nom"></p>
+
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" name="email" placeholder="exemple@mail.com">
+                    <p class="erreur" id="erreur-email"></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Votre message</legend>
+
+                    <label for="sujet">Sujet</label>
+                    <select id="sujet" name="sujet">
+                        <option value="">-- Choisissez un sujet --</option>
+                        <optgroup label="Professionnel">
+                            <option value="Proposition de stage">Proposition de stage</option>
+                            <option value="Opportunité d'emploi">Opportunité d'emploi</option>
+                            <option value="Collaboration sur un projet">Collaboration sur un projet</option>
+                        </optgroup>
+                        <optgroup label="Autre">
+                            <option value="Question sur mon portfolio">Question sur mon portfolio</option>
+                            <option value="Autre demande">Autre demande</option>
+                        </optgroup>
+                    </select>
+                    <p class="erreur" id="erreur-sujet"></p>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Écrivez votre message ici..."
+                        onkeyup="compter()"></textarea>
+                    <p class="compteur" id="compteur">0 / 500 caractères</p>
+                    <p class="erreur" id="erreur-message"></p>
+                </fieldset>
+
+                <input type="submit" value="Envoyer le message">
+                <p id="confirmation"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- ===== Carte ===== -->
+    <section class="section carte-map">
+        <h2>Où me trouver</h2>
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=10.68%2C34.70%2C10.84%2C34.78&amp;layer=mapnik"
+            title="Carte de Sfax, Tunisie"></iframe>
+    </section>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

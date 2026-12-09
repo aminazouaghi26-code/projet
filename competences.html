@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compétences informatiques d'Amina Zouaghi">
+    <title>Compétences | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html" class="actif">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Bandeau d'ouverture ===== -->
+    <section class="passions-hero">
+        <div class="cercle cercle1"></div>
+        <div class="cercle cercle2"></div>
+        <div class="cercle cercle3"></div>
+        <h1>Ma boîte à outils</h1>
+        <p>Des langages, des frameworks et des méthodes que j'ai utilisés dans de vrais projets.</p>
+    </section>
+
+    <!-- ===== Chiffres ===== -->
+    <section class="section">
+        <div class="bandeau">
+            <p class="citation">Une base solide en développement web et logiciel, complétée par les données.</p>
+            <div class="chiffres">
+                <div class="chiffre"><strong>9</strong>
+                    <p>Langages</p>
+                </div>
+                <div class="chiffre"><strong>6</strong>
+                    <p>Frameworks</p>
+                </div>
+                <div class="chiffre"><strong>3</strong>
+                    <p>SGBD</p>
+                </div>
+                <div class="chiffre"><strong>4</strong>
+                    <p>Projets</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Catégories ===== -->
+    <section class="section">
+        <h2>Mes domaines</h2>
+        <div class="cartes plusieurs">
+            <article class="carte c-violet">
+                <div class="icone">💻</div>
+                <h3>Langages</h3>
+                <p class="legende">Du web au backend, en passant par le mobile</p>
+                <ul class="badges">
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>PHP</li>
+                    <li>JavaScript</li>
+                    <li>C</li>
+                    <li>C#</li>
+                    <li>Dart</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </article>
+            <article class="carte c-bleu">
+                <div class="icone">🧩</div>
+                <h3>Frameworks</h3>
+                <p class="legende">Pour construire des applications complètes</p>
+                <ul class="badges">
+                    <li>Spring Boot</li>
+                    <li>Angular</li>
+                    <li>React.js</li>
+                    <li>Laravel</li>
+                    <li>.NET</li>
+                    <li>Flutter</li>
+                </ul>
+            </article>
+            <article class="carte c-fuchsia">
+                <div class="icone">🗄️</div>
+                <h3>Bases de données et BI</h3>
+                <p class="legende">Stocker, interroger, analyser</p>
+                <ul class="badges">
+                    <li>MySQL</li>
+                    <li>Oracle</li>
+                    <li>SQL Server</li>
+                    <li>Power BI</li>
+                    <li>Talend</li>
+                </ul>
+            </article>
+            <article class="carte c-indigo">
+                <div class="icone">🛠️</div>
+                <h3>Outils, DevOps et méthode</h3>
+                <p class="legende">Travailler proprement et en équipe</p>
+                <ul class="badges">
+                    <li>Docker</li>
+                    <li>GitLab</li>
+                    <li>Postman</li>
+                    <li>IntelliJ IDEA</li>
+                    <li>VS Code</li>
+                    <li>Scrum</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== Terminal ===== -->
+    <section class="section">
+        <h2>Mon profil en quelques lignes</h2>
+        <div class="terminal">
+            <div class="terminal-points">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <p><i>// competences.js</i></p>
+            <p><em>const</em> amina = {</p>
+            <p>&nbsp;&nbsp;formation: <strong>"Cycle ingénieur en Génie Informatique"</strong>,</p>
+            <p>&nbsp;&nbsp;langages: [<strong>"Java"</strong>, <strong>"Python"</strong>, <strong>"JavaScript"</strong>,
+                <strong>"PHP"</strong>],
+            </p>
+            <p>&nbsp;&nbsp;backend: <strong>"Spring Boot"</strong>,</p>
+            <p>&nbsp;&nbsp;frontend: [<strong>"Angular"</strong>, <strong>"React.js"</strong>],</p>
+            <p>&nbsp;&nbsp;methode: <strong>"Scrum"</strong>,</p>
+            <p>&nbsp;&nbsp;curieuse: <mark>true</mark></p>
+            <p>};</p>
+        </div>
+    </section>
+
+    <!-- ===== Stack du PFE ===== -->
+    <section class="section">
+        <h2>La stack de mon projet de fin d'études</h2>
+        <p style="margin-bottom: 25px;">Pick&amp;Track, l'application de gestion des flux de livraison, repose sur ces
+            technologies.</p>
+        <div class="flux">
+            <div class="etape">
+                <h3>Angular</h3>
+                <p>Interface web</p>
+            </div>
+            <div class="fleche">→</div>
+            <div class="etape">
+                <h3>Spring Boot</h3>
+                <p>API et sécurité JWT</p>
+            </div>
+            <div class="fleche">→</div>
+            <div class="etape">
+                <h3>Oracle DB</h3>
+                <p>Données</p>
+            </div>
+            <div class="fleche">→</div>
+            <div class="etape">
+                <h3>Docker</h3>
+                <p>Déploiement</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Tableau détaillé ===== -->
+    <section class="section">
+        <table>
+            <caption>Détail de mes compétences techniques</caption>
+            <thead>
+                <tr>
+                    <th>Catégorie</th>
+                    <th>Technologies</th>
+                    <th>Utilisées dans</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><b>Langages</b></td>
+                    <td>Java, Python, PHP, HTML, CSS, JavaScript, C, C#, Dart</td>
+                    <td>Tous mes projets</td>
+                </tr>
+                <tr>
+                    <td><b>Frameworks</b></td>
+                    <td>Spring Boot, Angular, React.js, Laravel, .NET, Flutter</td>
+                    <td>PFE, stage, projet d'examens</td>
+                </tr>
+                <tr>
+                    <td><b>SGBD</b></td>
+                    <td>MySQL, Oracle, SQL Server</td>
+                    <td>Hôtel, PFE, stage</td>
+                </tr>
+                <tr>
+                    <td><b>Business Intelligence</b></td>
+                    <td>Power BI, Talend</td>
+                    <td>Formation</td>
+                </tr>
+                <tr>
+                    <td><b>DevOps</b></td>
+                    <td>Docker, GitLab</td>
+                    <td>PFE, stage</td>
+                </tr>
+                <tr>
+                    <td><b>Systèmes d'exploitation</b></td>
+                    <td>Windows, Linux, Android</td>
+                    <td>Quotidien</td>
+                </tr>
+                <tr>
+                    <td><b>Outils et IDE</b></td>
+                    <td>IntelliJ IDEA, Visual Studio Code, Eclipse, Microsoft Visual Studio, Postman, DataGrip</td>
+                    <td>Stage, PFE, projets</td>
+                </tr>
+                <tr>
+                    <td><b>Méthodologie</b></td>
+                    <td>Agile Scrum (certifiée Scrum Fundamentals)</td>
+                    <td>Projets d'équipe</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">8 catégories de compétences</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- ===== Qualités ===== -->
+    <section class="section">
+        <h2 style="text-align: center;">Compétences transversales</h2>
+        <ul class="pastilles">
+            <li>Communication</li>
+            <li>Travail en équipe</li>
+            <li>Gestion du temps</li>
+            <li>Rigueur</li>
+        </ul>
+    </section>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>

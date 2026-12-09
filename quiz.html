@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz d'informatique">
+    <title>Quiz IT | Portfolio d'Amina Zouaghi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mode.js"></script>
+</head>
+
+<body>
+
+    <div class="barre-fond">
+        <div id="barre"></div>
+    </div>
+    <div class="compteur-fixe" id="compteur-fixe">0 / 15</div>
+
+    <!-- ===== En-tête et menu ===== -->
+    <header>
+        <a href="index.html" class="logo">Amina Zouaghi</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="experiences.html">Expériences</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html" class="actif">Quiz</a>
+            <a href="temoignage.html">Témoignage</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <input type="button" id="btn-mode" value="🌓" title="Mode clair / sombre" onclick="changerMode()">
+    </header>
+
+    <!-- ===== Bandeau d'ouverture ===== -->
+    <section class="passions-hero">
+        <div class="cercle cercle1"></div>
+        <div class="cercle cercle2"></div>
+        <div class="cercle cercle3"></div>
+        <h1>Quiz IT</h1>
+        <p>15 questions pour tester tes connaissances en informatique. Prêt(e) à relever le défi ?</p>
+    </section>
+
+    <!-- ===== Règles ===== -->
+    <section class="section">
+        <div class="bandeau">
+            <p class="citation">Réponds à toutes les questions, valide, puis découvre ta note et la correction.</p>
+            <div class="chiffres">
+                <div class="chiffre"><strong>15</strong>
+                    <p>Questions</p>
+                </div>
+                <div class="chiffre"><strong>4</strong>
+                    <p>Types de réponses</p>
+                </div>
+                <div class="chiffre"><strong>1</strong>
+                    <p>Point par bonne réponse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Quiz ===== -->
+    <section class="section">
+        <form id="quiz" onsubmit="return corriger()" onchange="majProgression()" oninput="majProgression()">
+            <fieldset class="question" id="fs1">
+                <legend><b>1</b>Que signifie l'acronyme HTML ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+                <label class="choix"><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+                <label class="choix"><input type="radio" name="q1" value="c"> HyperText Machine Language</label>
+                <label class="choix"><input type="radio" name="q1" value="d"> Home Tool Markup Language</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs2">
+                <legend><b>2</b>Quel langage sert à mettre en forme (styliser) une page web ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q2" value="a"> HTML</label>
+                <label class="choix"><input type="radio" name="q2" value="b"> CSS</label>
+                <label class="choix"><input type="radio" name="q2" value="c"> PHP</label>
+                <label class="choix"><input type="radio" name="q2" value="d"> Python</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs3">
+                <legend><b>3</b>Combien de bits contient un octet ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q3" value="a"> 4</label>
+                <label class="choix"><input type="radio" name="q3" value="b"> 8</label>
+                <label class="choix"><input type="radio" name="q3" value="c"> 16</label>
+                <label class="choix"><input type="radio" name="q3" value="d"> 32</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs4">
+                <legend><b>4</b>Que signifie SQL ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q4" value="a"> Simple Question Language</label>
+                <label class="choix"><input type="radio" name="q4" value="b"> Structured Query Language</label>
+                <label class="choix"><input type="radio" name="q4" value="c"> System Quality Logic</label>
+                <label class="choix"><input type="radio" name="q4" value="d"> Standard Queue List</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs5">
+                <legend><b>5</b>Quel composant est considéré comme le « cerveau » de l'ordinateur ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q5" value="a"> La RAM</label>
+                <label class="choix"><input type="radio" name="q5" value="b"> Le disque dur</label>
+                <label class="choix"><input type="radio" name="q5" value="c"> Le processeur (CPU)</label>
+                <label class="choix"><input type="radio" name="q5" value="d"> La carte graphique</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs6">
+                <legend><b>6</b>Quel protocole sécurise les échanges entre un navigateur et un site web ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q6" value="a"> HTTP</label>
+                <label class="choix"><input type="radio" name="q6" value="b"> FTP</label>
+                <label class="choix"><input type="radio" name="q6" value="c"> HTTPS</label>
+                <label class="choix"><input type="radio" name="q6" value="d"> SMTP</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs7">
+                <legend><b>7</b>Lequel de ces systèmes d'exploitation est open source ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q7" value="a"> Windows</label>
+                <label class="choix"><input type="radio" name="q7" value="b"> Linux</label>
+                <label class="choix"><input type="radio" name="q7" value="c"> macOS</label>
+                <label class="choix"><input type="radio" name="q7" value="d"> iOS</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs8">
+                <legend><b>8</b>Quel est le rôle d'un compilateur ?</legend>
+                <span class="type-question">Choix unique</span>
+                <label class="choix"><input type="radio" name="q8" value="a"> Traduire le code source en langage
+                    machine</label>
+                <label class="choix"><input type="radio" name="q8" value="b"> Corriger automatiquement les bugs</label>
+                <label class="choix"><input type="radio" name="q8" value="c"> Sauvegarder les fichiers</label>
+                <label class="choix"><input type="radio" name="q8" value="d"> Connecter l'ordinateur à Internet</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs9">
+                <legend><b>9</b>Quel langage s'exécute directement dans le navigateur pour rendre une page interactive ?
+                </legend>
+                <span class="type-question">Liste déroulante</span>
+                <select id="q9" name="q9">
+                    <option value="">-- Choisis une réponse --</option>
+                    <optgroup label="Langages de description">
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                    </optgroup>
+                    <optgroup label="Langages de programmation">
+                        <option value="js">JavaScript</option>
+                        <option value="php">PHP</option>
+                        <option value="java">Java</option>
+                    </optgroup>
+                    <optgroup label="Bases de données">
+                        <option value="sql">SQL</option>
+                    </optgroup>
+                </select>
+            </fieldset>
+
+            <fieldset class="question" id="fs10">
+                <legend><b>10</b>Quel est le port par défaut du protocole HTTP ?</legend>
+                <span class="type-question">Liste déroulante</span>
+                <select id="q10" name="q10">
+                    <option value="">-- Choisis une réponse --</option>
+                    <option value="21">21</option>
+                    <option value="80">80</option>
+                    <option value="443">443</option>
+                    <option value="3306">3306</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="question" id="fs11">
+                <legend><b>11</b>Quelle structure de données fonctionne selon le principe LIFO (dernier entré, premier
+                    sorti) ?</legend>
+                <span class="type-question">Liste déroulante</span>
+                <select id="q11" name="q11">
+                    <option value="">-- Choisis une réponse --</option>
+                    <option value="tableau">Le tableau</option>
+                    <option value="file">La file</option>
+                    <option value="pile">La pile</option>
+                    <option value="arbre">L'arbre</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="question" id="fs12">
+                <legend><b>12</b>Quels sont des systèmes de gestion de bases de données ?</legend>
+                <span class="type-question">Plusieurs réponses possibles</span>
+                <label class="choix"><input type="checkbox" name="q12" value="mysql"> MySQL</label>
+                <label class="choix"><input type="checkbox" name="q12" value="oracle"> Oracle</label>
+                <label class="choix"><input type="checkbox" name="q12" value="angular"> Angular</label>
+                <label class="choix"><input type="checkbox" name="q12" value="photoshop"> Photoshop</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs13">
+                <legend><b>13</b>Quels sont des langages orientés objet ?</legend>
+                <span class="type-question">Plusieurs réponses possibles</span>
+                <label class="choix"><input type="checkbox" name="q13" value="java"> Java</label>
+                <label class="choix"><input type="checkbox" name="q13" value="csharp"> C#</label>
+                <label class="choix"><input type="checkbox" name="q13" value="html"> HTML</label>
+                <label class="choix"><input type="checkbox" name="q13" value="c"> C</label>
+            </fieldset>
+
+            <fieldset class="question" id="fs14">
+                <legend><b>14</b>Quelle balise HTML permet de créer un lien hypertexte ?</legend>
+                <span class="type-question">Réponse courte</span>
+                <input type="text" id="q14" name="q14" placeholder="Écris la balise ou la lettre">
+            </fieldset>
+
+            <fieldset class="question" id="fs15">
+                <legend><b>15</b>Quelle commande Linux affiche le contenu d'un dossier ?</legend>
+                <span class="type-question">Réponse courte</span>
+                <input type="text" id="q15" name="q15" placeholder="Écris la commande">
+            </fieldset>
+
+            <div class="actions-quiz">
+                <input type="submit" class="btn btn-plein" value="Valider mes réponses">
+                <input type="button" class="btn btn-contour" value="Recommencer" onclick="recommencer()">
+            </div>
+        </form>
+    </section>
+
+    <!-- ===== Résultat (rempli par JavaScript) ===== -->
+    <section class="section" id="resultat"></section>
+
+    <!-- ===== Pied de page ===== -->
+    <footer>
+        <div class="footer-contenu">
+            <div>
+                <h3>Amina Zouaghi</h3>
+                <p>Élève ingénieure en Génie Informatique<br>IIT</p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p><a href="mailto:aminazouaghi26@gmail.com">aminazouaghi26@gmail.com</a></p>
+                <p>Sfax, Tunisie</p>
+            </div>
+            <div>
+                <h3>Réseaux</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/amina-zouaghi-33420a32a/">LinkedIn</a><br>
+                    <a href="https://github.com/">GitHub</a>
+                </p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">© 2026 Amina Zouaghi. Tous droits réservés.</p>
+    </footer>
+
+    <script src="js/quiz.js"></script>
+</body>
+
+</html>
